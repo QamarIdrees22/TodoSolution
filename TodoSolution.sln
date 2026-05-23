@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccess", "DataAccess\DataAccess.csproj", "{BF689A31-7E48-46B6-A44B-464E876C4F93}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Business", "Business\Business.csproj", "{F587FE02-8069-4D7C-B1D7-C520EA4D5AF1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Web", "Web\Web.csproj", "{E9A303A5-2468-4450-AFA0-449E37A0DB0C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BF689A31-7E48-46B6-A44B-464E876C4F93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF689A31-7E48-46B6-A44B-464E876C4F93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF689A31-7E48-46B6-A44B-464E876C4F93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF689A31-7E48-46B6-A44B-464E876C4F93}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F587FE02-8069-4D7C-B1D7-C520EA4D5AF1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F587FE02-8069-4D7C-B1D7-C520EA4D5AF1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F587FE02-8069-4D7C-B1D7-C520EA4D5AF1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F587FE02-8069-4D7C-B1D7-C520EA4D5AF1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E9A303A5-2468-4450-AFA0-449E37A0DB0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9A303A5-2468-4450-AFA0-449E37A0DB0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9A303A5-2468-4450-AFA0-449E37A0DB0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9A303A5-2468-4450-AFA0-449E37A0DB0C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
